@@ -1,0 +1,13 @@
+# Pale Blue Dot - Robots.txt
+User-agent: *
+Allow: /
+
+# Block access to source files and development resources
+Disallow: /src/
+Disallow: /node_modules/
+
+# Crawl delay
+Crawl-delay: 10
+
+# Sitemap location
+Sitemap: https://palebluedot.world/sitemap.xml
